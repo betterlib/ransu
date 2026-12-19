@@ -77,9 +77,7 @@ describe.each(names)("%s", (name) => {
   it("rejects state from a different algorithm", () => {
     const engine = create(1);
     const other = name === "pcg32" ? sfc32(1) : pcg32(1);
-    expect(() => engine.setState?.(other.getState?.() as never)).toThrow(
-      RansuError
-    );
+    expect(() => engine.setState?.(other.getState?.())).toThrow(RansuError);
   });
 
   it("clones without sharing state", () => {
