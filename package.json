@@ -25,11 +25,11 @@
   ],
   "homepage": "https://ransu.otnc.dev",
   "bugs": {
-    "url": "https://github.com/otnc/ransu/issues"
+    "url": "https://github.com/betterlib/ransu/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/otnc/ransu.git"
+    "url": "git+https://github.com/betterlib/ransu.git"
   },
   "license": "MIT",
   "author": "otoneko.",

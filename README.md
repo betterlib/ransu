@@ -3,8 +3,8 @@
 > Convenient and easy-to-use random functions.
 
 [![npm](https://img.shields.io/npm/v/ransu)](https://www.npmjs.com/package/ransu)
-[![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/otnc/ransu/ci.yml?branch=main)](https://github.com/otnc/ransu/actions)
-[![GitHub](https://img.shields.io/github/license/otnc/ransu)](https://github.com/otnc/ransu/blob/main/LICENSE)
+[![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/betterlib/ransu/ci.yml?branch=main)](https://github.com/betterlib/ransu/actions)
+[![GitHub](https://img.shields.io/github/license/betterlib/ransu)](https://github.com/betterlib/ransu/blob/main/LICENSE)
 [![Node](https://img.shields.io/node/v/ransu)](https://www.npmjs.com/package/ransu)
 
 _ransu_ — from 乱数 (_ransū_), Japanese for "random number".
