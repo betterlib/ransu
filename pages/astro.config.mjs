@@ -47,7 +47,7 @@ export default defineConfig({
         {
           icon: "github",
           label: "GitHub",
-          href: "https://github.com/otnc/ransu",
+          href: "https://github.com/betterlib/ransu",
         },
         {
           icon: "npm",
@@ -56,7 +56,7 @@ export default defineConfig({
         },
       ],
       editLink: {
-        baseUrl: "https://github.com/otnc/ransu/edit/main/pages/",
+        baseUrl: "https://github.com/betterlib/ransu/edit/main/pages/",
       },
       sidebar: [
         {
